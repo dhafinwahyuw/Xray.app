@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+.venv_py311/
+.vscode/
+*.pth
